@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudipta Kuila — First-Year CSE Student &amp; Builder</title>
+  <meta
+    name="description"
+    content="Portfolio of Sudipta Kuila — First-year CSE student at Newton School of Technology (S-VYASA), building cool things with Python, Web Dev, and AI research."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Preahvihear&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Sudipta Kuila Home">
+        <span class="logo-mark">SK</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#focus" class="nav-link">Focus</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container" id="home">
+      <div class="hero-top reveal">
+        <div class="avatar-wrap">
+          <div class="avatar-glow" aria-hidden="true"></div>
+          <div class="avatar-frame">
+            <img src="profile.jpg" alt="Portrait of Sudipta Kuila" class="avatar-img" />
+          </div>
+          <div class="hello-annotation">
+            <svg class="curved-arrow" viewBox="0 0 110 64" fill="none" aria-hidden="true">
+              <path
+                d="M104 10C72 6 38 14 14 50"
+                stroke="#C084FC"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-dasharray="4 4"
+              />
+              <path
+                d="M10 38L13 51L26 47"
+                stroke="#C084FC"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="hello-text">Hello! I am <span class="accent">Sudipta Kuila</span></span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-eyebrow">A First-Year Builder who</p>
+          <h1 class="hero-title">
+            Turns curiosity into
+            <span class="word-oval">
+              <span class="accent-bright">code</span>
+              <svg class="oval-svg" viewBox="0 0 160 66" fill="none" aria-hidden="true">
+                <ellipse
+                  cx="80"
+                  cy="33"
+                  rx="75"
+                  ry="27"
+                  transform="rotate(-3 80 33)"
+                  stroke="#FFFFFF"
+                  stroke-width="1.6"
+                  stroke-opacity="0.78"
+                />
+              </svg>
+            </span>
+          </h1>
+          <p class="hero-subnote">
+            Because every great project starts with a blank canvas and a wild idea.
+          </p>
+        </div>
+      </div>
+
+      <!-- About Block directly under Hero (matches template flow) -->
+      <div class="about-block reveal" id="about">
+        <h2 class="about-headline">
+          I'm a <span class="typing-text" id="typingText">First-Year CSE Student</span><span class="cursor">|</span>
+        </h2>
+        <p class="about-meta">
+          Currently studying at
+          <span class="college-badge">
+            <span class="badge-dot"></span>
+            Newton School of Technology (S-VYASA)
+          </span>
+          <span class="meta-sep">•</span>
+          <span>Class of 2030</span>
+          <span class="meta-sep">•</span>
+          <span>Bangalore, India</span>
+        </p>
+
+        <p class="about-description">
+          Curious mind, part-time builder, and full-time creator. First-year CSE student building
+          cool things with Python &amp; Web Dev — always exploring new tech from scratch. When I'm
+          away from the screen, you'll find me bringing my own worlds to life on a sketchpad,
+          painting, listening to music, or diving into a good video game.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore My Builds</a>
+          <a
+            href="https://github.com/kuilasudipto01"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+            GitHub Profile
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus / Learning Grid (replaces Work Experience 2x2 glowing cards) -->
+    <section class="section container" id="focus">
+      <div class="section-heading reveal">
+        <h2 class="section-title">What I'm Exploring</h2>
+        <p class="section-subtitle">
+          Building strong fundamentals across code, developer tools, and creative tech.
+        </p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="glow-card reveal">
+          <div class="card-icon icon-purple" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h3>Python &amp; Problem Solving</h3>
+            <p>
+              Strengthening core programming logic, scripting small automations, and practicing
+              clean, readable Python code every day.
+            </p>
+            <span class="card-tag">Core Focus</span>
+          </div>
+        </article>
+
+        <article class="glow-card reveal">
+          <div class="card-icon icon-pink" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <circle cx="7" cy="6.5" r="0.8" fill="currentColor"></circle>
+              <circle cx="10" cy="6.5" r="0.8" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h3>Web Development Basics</h3>
+            <p>
+              Designing crisp, responsive interfaces with HTML &amp; CSS while learning how modern
+              web layouts come together from scratch.
+            </p>
+            <span class="card-tag">Building</span>
+          </div>
+        </article>
+
+        <article class="glow-card reveal">
+          <div class="card-icon icon-indigo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h3>Git, GitHub &amp; Linux CLI</h3>
+            <p>
+              Getting comfortable inside the terminal — managing versions, pushing projects to
+              GitHub, and learning real-world developer workflows.
+            </p>
+            <span class="card-tag">Daily Habit</span>
+          </div>
+        </article>
+
+        <article class="glow-card reveal">
+          <div class="card-icon icon-violet" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4L12 2z"></path>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h3>AI Research &amp; Creative Tech</h3>
+            <p>
+              Curiously reading up on how artificial intelligence works today, and blending my
+              background in sketching and painting with tech.
+            </p>
+            <span class="card-tag">Curious About</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Orbital Tech Stack Section (signature visual from ibii.dev template) -->
+    <section class="section orbit-section container reveal" aria-label="Tech stack and tools">
+      <p class="orbit-heading">
+        Currently sharpening my toolkit in
+        <span class="accent">Python, Git &amp; AI</span>
+        to build projects that actually solve real problems.
+      </p>
+
+      <div class="stack-pills">
+        <div class="pill" title="Python"><span>Py</span> Python</div>
+        <div class="pill" title="HTML5"><span>&lt;/&gt;</span> HTML</div>
+        <div class="pill" title="CSS3"><span>#</span> CSS</div>
+        <div class="pill" title="Git"><span>git</span> Git</div>
+        <div class="pill" title="GitHub"><span>gh</span> GitHub</div>
+        <div class="pill" title="VS Code"><span>VS</span> VS Code</div>
+        <div class="pill" title="PyCharm"><span>PC</span> PyCharm</div>
+        <div class="pill" title="Linux"><span>$_</span> Linux</div>
+        <div class="pill" title="CLI Commands"><span>&gt;_</span> CLI</div>
+        <div class="pill pill-accent" title="AI Research"><span>AI</span> AI Research</div>
+      </div>
+
+      <div class="orbit-visual" aria-hidden="true">
+        <div class="orbit-glow"></div>
+        <div class="orbit-ring ring-3"></div>
+        <div class="orbit-ring ring-2"></div>
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-dot dot-a"></div>
+        <div class="orbit-dot dot-b"></div>
+        <div class="orbit-dot dot-c"></div>
+        <div class="orbit-dot dot-d"></div>
+        <div class="orbit-core">
+          <span>SK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section (alternating Z-pattern with frosted glass cards) -->
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <h2 class="section-title">Featured Builds</h2>
+        <p class="section-subtitle">
+          Starter projects &amp; learning experiments — swap in your own links anytime as you ship more!
+        </p>
+      </div>
+
+      <!-- Project 1 -->
+      <article class="project-row reveal">
+        <div class="project-info">
+          <span class="project-eyebrow">Starter Project • Python</span>
+          <h3 class="project-title">CLI Study &amp; Task Tracker</h3>
+          <div class="project-glass">
+            <p>
+              A lightweight terminal companion built to track daily coding goals, college
+              assignments, and practice streaks right from the Linux command line — focused on
+              clean Python logic and simple local storage.
+            </p>
+          </div>
+          <ul class="project-tech">
+            <li>Python</li>
+            <li>Linux CLI</li>
+            <li>File Handling</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/kuilasudipto01" target="_blank" rel="noopener noreferrer" aria-label="View GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-visual">
+          <div class="mockup-glow"></div>
+          <div class="mockup-window terminal-mock">
+            <div class="mock-bar">
+              <span></span><span></span><span></span>
+              <small>sudipta@linux: ~/study-tracker</small>
+            </div>
+            <div class="mock-body mono">
+              <p><span class="t-prompt">$</span> python3 tracker.py --today</p>
+              <p class="t-dim">──────────────────────────────────</p>
+              <p><span class="t-ok">✔</span> Complete Python loops practice</p>
+              <p><span class="t-ok">✔</span> Push portfolio v1 to GitHub</p>
+              <p><span class="t-pend">○</span> Read 1 paper note on LLMs</p>
+              <p><span class="t-pend">○</span> Sketch evening concept art</p>
+              <p class="t-dim">──────────────────────────────────</p>
+              <p><span class="t-accent">Streak:</span> 12 days  •  <span class="t-accent">Done:</span> 2/4</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 (Reversed) -->
+      <article class="project-row reverse reveal">
+        <div class="project-info">
+          <span class="project-eyebrow">Starter Project • Web Dev</span>
+          <h3 class="project-title">Sketchpad &amp; Code Gallery</h3>
+          <div class="project-glass">
+            <p>
+              A minimal dark-mode gallery designed to unite my hand-drawn sketches, paintings, and
+              early web experiments in one scrollable space — practicing responsive CSS layouts,
+              cards, and visual storytelling.
+            </p>
+          </div>
+          <ul class="project-tech">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Responsive Grid</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/kuilasudipto01" target="_blank" rel="noopener noreferrer" aria-label="View GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-visual">
+          <div class="mockup-glow glow-right"></div>
+          <div class="mockup-window gallery-mock">
+            <div class="mock-bar">
+              <span></span><span></span><span></span>
+              <small>sketchpad-gallery.local</small>
+            </div>
+            <div class="gallery-grid">
+              <div class="art-tile tile-1"><span>World Sketch #01</span></div>
+              <div class="art-tile tile-2"><span>Night Sky Study</span></div>
+              <div class="art-tile tile-3"><span>CSS Layout Lab</span></div>
+              <div class="art-tile tile-4"><span>Game Concept</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-row reveal">
+        <div class="project-info">
+          <span class="project-eyebrow">Starter Project • Git &amp; AI</span>
+          <h3 class="project-title">AI Research &amp; Dev Notes</h3>
+          <div class="project-glass">
+            <p>
+              An organized open-source notebook where I document what I'm learning about AI,
+              Python fundamentals, Linux commands, and Git workflows — making complex concepts
+              simple enough to revisit and share with classmates.
+            </p>
+          </div>
+          <ul class="project-tech">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>AI Research</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/kuilasudipto01" target="_blank" rel="noopener noreferrer" aria-label="View GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-visual">
+          <div class="mockup-glow"></div>
+          <div class="mockup-window notes-mock">
+            <div class="mock-bar">
+              <span></span><span></span><span></span>
+              <small>ai-learning-log / README.md</small>
+            </div>
+            <div class="notes-body">
+              <div class="note-row">
+                <span class="note-badge">01</span>
+                <div>
+                  <strong>How Neural Nets Learn</strong>
+                  <small>Visual intuition &amp; beginner takeaways</small>
+                </div>
+              </div>
+              <div class="note-row">
+                <span class="note-badge">02</span>
+                <div>
+                  <strong>Git &amp; CLI Cheat Sheet</strong>
+                  <small>Branches, commits, SSH &amp; daily commands</small>
+                </div>
+              </div>
+              <div class="note-row">
+                <span class="note-badge">03</span>
+                <div>
+                  <strong>Python Mini-Snippets</strong>
+                  <small>Clean examples from first-year coursework</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Beyond the Screen Strip -->
+    <section class="section container reveal" aria-label="Beyond the screen">
+      <div class="beyond-card">
+        <span class="beyond-label">When I'm away from the screen</span>
+        <div class="beyond-items">
+          <span>✏️ Sketching Worlds</span>
+          <span>🎨 Painting</span>
+          <span>🎧 Music</span>
+          <span>🎮 Video Games</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer class="contact container reveal" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-text">
+        I'm always excited to collaborate on first-year projects, hackathons, or just talk about
+        Python, AI, art, and games. Feel free to reach out!
+      </p>
+
+      <div class="email-row">
+        <a href="mailto:sudiptokuila@gmail.com" class="email-link">sudiptokuila@gmail.com</a>
+        <button class="copy-btn" id="copyEmailBtn" type="button" title="Copy email address">
+          Copy
+        </button>
+      </div>
+
+      <div class="social-links">
+        <a
+          href="https://github.com/kuilasudipto01"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+        </a>
+        <a
+          href="mailto:sudiptokuila@gmail.com"
+          class="social-icon"
+          aria-label="Email"
+          title="Email Sudipta"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M22 6l-10 7L2 6"></path>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-note">
+        Built with curiosity by Sudipta Kuila • Bangalore, Karnataka, India
+      </p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
